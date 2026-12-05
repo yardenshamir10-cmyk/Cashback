@@ -1,0 +1,4 @@
+OrderID,Date,Amount,Status
+A101,2026-12-01,120,Paid
+A102,2026-12-02,85,Pending
+A103,2026-12-03,210,Paid
